@@ -1,0 +1,1087 @@
+# HAP Lab + Stephen Van Hedger publications: the single source for both sites.
+# One entry per work, newest first within each year.
+#   type:      article (peer-reviewed) | preprint | chapter | entry (encyclopedia)
+#              Publications pages group by type, as in the CV: articles, chapters & entries, preprints
+#   authors:   APA "Surname, I.I." strings; "…" marks APA truncation (20+ authors)
+#   students:  authors who were HAP Lab students (marked * on the lab site)
+#   co_first:  co-first authors (marked + )
+#   status:    e.g. "Advance online publication" while volume/pages are pending
+#   pdf:       file name in pubs/ (omit if no PDF)
+#   lab_site:  false hides it from haplab.ca (current rule: 2020+ articles and preprints)
+
+- id: 2025-psyarxiv-clarke
+  type: preprint
+  year: 2025
+  authors:
+  - Clarke, M.
+  - Tong, N.
+  - Van Hedger, K.
+  - Van Hedger, S.C.
+  students:
+  - Clarke, M.
+  - Tong, N.
+  title: Absorption facilitates nature-related restoration from spoken stories
+  journal: PsyArXiv
+  doi: 10.31234/osf.io/u79jr_v1
+  lab_site: true
+
+- id: 2021-psyarxiv-vanhedger
+  type: preprint
+  year: 2021
+  authors:
+  - Van Hedger, S.C.
+  - Winspear, M.
+  - Batterink, L.J.
+  title: Talker variability facilitates the statistical learning of speech sounds
+  journal: PsyArXiv
+  doi: 10.31234/osf.io/t8eyh
+  lab_site: true
+
+- id: 2026-cog
+  type: article
+  year: 2026
+  authors:
+  - Rovetti, J.E.
+  - Johnsrude, I.S.
+  - Van Hedger, S.C.
+  title: The cognitive architecture of degraded speech intelligibility
+  journal: Cognition
+  volume: '277'
+  article: '106692'
+  doi: 10.1016/j.cognition.2026.106692
+  pdf: 2026_COG.pdf
+  lab_site: true
+
+- id: 2026-mc
+  type: article
+  year: 2026
+  authors:
+  - Reyes, S.
+  - Van Hedger, S.C.
+  - Kalra, P.B.
+  - Batterink, L.J.
+  title: 'When attention matters: Domain-specific disruption of explicit but not implicit memory in statistical
+    learning'
+  journal: Memory & Cognition
+  status: Advance online publication
+  doi: 10.3758/s13421-026-01920-3
+  pdf: 2026_MC.pdf
+  lab_site: true
+
+- id: 2026-zhao
+  type: article
+  year: 2026
+  authors:
+  - Zhao, Y.
+  - Jovanovic, K.
+  - Van Hedger, S.C.
+  students:
+  - Zhao, Y.
+  - Jovanovic, K.
+  title: The effects of binaural beats on attention, reading comprehension, and mood
+  journal: Current Psychology
+  volume: '45'
+  article: '764'
+  doi: 10.1007/s12144-026-09333-w
+  pdf: 2026_CUPS.pdf
+  lab_site: true
+
+- id: 2026-jevp
+  type: article
+  year: 2026
+  authors:
+  - Cotton, A.
+  - Van Hedger, S.C.
+  - Macpherson, E.A.
+  - Grahn, J.A.
+  title: 'Welcome to the jungle: Aesthetic preference mediates soundscape evaluation, with limited effects of ultrasound
+    exposure'
+  journal: Journal of Environmental Psychology
+  volume: '110'
+  article: '102966'
+  doi: 10.1016/j.jenvp.2026.102966
+  pdf: 2026_JEVP.pdf
+  lab_site: true
+
+- id: 2026-jslhr
+  type: article
+  year: 2026
+  authors:
+  - Robinson, S.
+  - Platkin, R.
+  - Bobbitt, S.
+  - Van Hedger, S.C.
+  - Butler, B.E.
+  title: Objective and subjective measures of children’s engagement with auditory narratives
+  journal: Journal of Speech, Language, and Hearing Research
+  doi: 10.1044/2025_JSLHR-25-00646
+  pdf: 2026_JSLHR.pdf
+  lab_site: true
+
+- id: 2025-sr
+  type: article
+  year: 2025
+  authors:
+  - Longman, D.P.
+  - Van Hedger, S.C.
+  - McEwan, K.
+  - Griffin, E.
+  - Hannon, C.
+  - Harvey, I.
+  - Kikuta, T.
+  - Nickels, M.
+  - O’Donnell, E.
+  - Pham, V.A.
+  - Robinson, J.
+  - Slater, R.
+  - Szazvai, M.
+  - Williams, J.
+  - Shaw, C.N.
+  title: Forest soundscapes improve mood, restoration and cognition, but not physiological stress or immunity, relative
+    to industrial soundscapes
+  journal: Scientific Reports
+  volume: '15'
+  article: '33967'
+  doi: 10.1038/s41598-025-11469-x
+  pdf: 2025_SR.pdf
+  lab_site: true
+
+- id: 2025-pi
+  type: article
+  year: 2025
+  authors:
+  - Thomson, J.S.H.
+  - Van Hedger, S.C.
+  students:
+  - Thomson, J.S.H.
+  title: 'Online mindfulness training improves metacognitive awareness but not cognitive performance among university
+    students: A randomized longitudinal study'
+  journal: Psychology International
+  volume: '7'
+  issue: '3'
+  article: '60'
+  doi: 10.3390/psycholint7030060
+  pdf: 2025_PI.pdf
+  lab_site: true
+
+- id: 2025-nc
+  type: article
+  year: 2025
+  authors:
+  - Whiteford, K.L.
+  - Baltzell, L.S.
+  - Chiu, M.
+  - Cooper, J.K.
+  - Faucher, S.
+  - Goh, P.Y.
+  - Hagedorn, A.
+  - Irsik, V.C.
+  - Irvine, A.
+  - Lim, S.J.
+  - Mesik, J.L.
+  - Mesquita, B.
+  - Oakes, B.
+  - Rajappa, N.
+  - Roverud, E.
+  - Schrlau, A.E.
+  - Van Hedger, S.C.
+  - Bharadwaj, H.M.
+  - Johnsrude, I.S.
+  - …
+  - Oxenham, A.J.
+  title: Large-scale multi-site study shows no association between musical training and early auditory neural sound
+    encoding
+  journal: Nature Communications
+  volume: '16'
+  article: '7152'
+  doi: 10.1038/s41467-025-62155-5
+  pdf: 2025_NC.pdf
+  lab_site: true
+
+- id: 2025-jevp
+  type: article
+  year: 2025
+  authors:
+  - Ahmed, H.
+  - Van Hedger, K.
+  - Berman, M.G.
+  - Van Hedger, S.C.
+  students:
+  - Ahmed, H.
+  title: Using degraded sounds to examine the relationship between cognitive restoration and preference
+  journal: Journal of Environmental Psychology
+  volume: '104'
+  article: '102608'
+  doi: 10.1016/j.jenvp.2025.102608
+  pdf: 2025_JEVP.pdf
+  lab_site: true
+
+- id: 2025-rsos
+  type: article
+  year: 2025
+  authors:
+  - Henry, M.
+  - Obleser, J.
+  - Crusey, M.
+  - Fuller, E.R.
+  - Lee, Y.S.
+  - Meyer, M.
+  - Acosta, E.A.M.
+  - Van Hedger, S.C.
+  - Inbar, M.
+  - Oderbolz, C.
+  - Dunham, S.A.
+  - Anankul, Y.
+  - Sabo, L.E.
+  - Keitel, C.
+  - Maddox, R.K.
+  - Mehl, K.
+  - Aslan, G.
+  - Martens, P.A.
+  - Sauppe, S.
+  - Horovitz, M.
+  - Kinghorn, E.E.
+  - Koukouvinis, Bosker, H.R.
+  - Huviyetli, M.
+  - Leung, C.
+  - Symons, A.E.
+  - Strauß, A.
+  - Chait, M.
+  - Hu, M.
+  - Eulitz, C.
+  - Salagovic, C.A.
+  - Davis, C.
+  - Severijnen, G.G.A.
+  - Kosachenko, A.I.
+  - Alain, C.
+  - Kim, J.
+  - Grahn, J.
+  - Sidhu, R.K.
+  - Megighian, C.
+  - Butler, B.E.
+  - Sears, D.
+  - Herrmann, B.
+  - Griffiths, M.L.
+  - Landau, A.N.
+  - Razin, R.
+  - Grassi, M.
+  - Levitsky, A.
+  - Holt, L.L.
+  - Belfi, Stewart, H.J.
+  - Shinn-Cunningham, B.
+  - Gomez, C.
+  - Brookes, F.
+  - Smith, E.D.
+  - Axler, E.
+  - Bakardjian, K.
+  - Hochstrasser, D.
+  - Guiotto Nai Fovino, L.
+  - Tune, S.
+  - Pavlov, Y.G.
+  - Lee, K.A.
+  - Xavier, A.G.
+  - Keitel, A.
+  - Rogers, C.S.
+  - Maltseva, A.
+  - Strauss, J.L.
+  - Lodol, F.F.
+  - Arsiwala, N.
+  - Peelle, J.
+  students:
+  - Axler, E.
+  title: How strong is the rhythm of perception? A registered replication of Hickok, Farahbod, and Saberi (2015)
+  journal: Royal Society Open Science
+  volume: '12'
+  article: '220497'
+  doi: 10.1098/rsos.220497
+  pdf: 2025_RSOS.pdf
+  lab_site: true
+
+- id: 2025-app
+  type: article
+  year: 2025
+  authors:
+  - Cormier, H.
+  - Tsang, C.D.
+  - Van Hedger, S.C.
+  students:
+  - Cormier, H.
+  title: The role of attention in inducing a musically induced visual motion aftereffect
+  journal: Attention, Perception, & Psychophysics
+  volume: '87'
+  pages: 480-497
+  doi: 10.3758/s13414-024-02985-5
+  pdf: 2025_APP.pdf
+  lab_site: true
+
+- id: 2025-mc
+  type: article
+  year: 2025
+  authors:
+  - Van Hedger, S.C.
+  - Jovanovic, K.
+  - Grenier, A.
+  - Hoh, S.Y.
+  students:
+  - Jovanovic, K.
+  - Grenier, A.
+  - Hoh, S.Y.
+  title: Short-term pitch memory predicts both incidentally and intentionally acquired absolute pitch categories
+  journal: Memory & Cognition
+  volume: '53'
+  pages: 1836-1848
+  doi: 10.3758/s13421-025-01686-0
+  pdf: 2025_MC.pdf
+  lab_site: true
+
+- id: 2025-cambridge
+  type: chapter
+  year: 2025
+  authors:
+  - Van Hedger, S.C.
+  - Maheshwari, U.
+  title: 'Music and language in the brain: Balancing domain-specific and domain-general mechanisms'
+  source: In E. Andrews (Ed.), Cambridge Handbook of Language and Brain. Cambridge University Press.
+  doi: 10.1017/9781009202336
+  lab_site: false
+
+- id: 2024-cups-babalola
+  type: article
+  year: 2024
+  authors:
+  - Babalola, O.
+  - Van Hedger, K.
+  - Van Hedger, S.C.
+  students:
+  - Babalola, O.
+  title: Misophonia is associated with heightened emotion evocation by music
+  journal: Current Psychology
+  volume: '43'
+  pages: 36294-36305
+  doi: 10.1007/s12144-024-07050-w
+  pdf: 2024_CUPS.pdf
+  lab_site: true
+
+- id: 2024-paca
+  type: article
+  year: 2024
+  authors:
+  - Bongiovanni, N.
+  - Chan, T.M.V.
+  - Van Hedger, S.C.
+  - Findley, C.
+  - Hoeckner, B.
+  students:
+  - Bongiovanni, N.
+  title: Pitch height and mode have asymmetrical effects on the perception of mixed emotions in major and minor
+    seventh chords
+  journal: Psychology of Aesthetics, Creativity, and the Arts
+  status: Advance online publication
+  doi: 10.1037/aca0000705
+  pdf: 2024_PACA.pdf
+  lab_site: true
+
+- id: 2024-mc
+  type: article
+  year: 2024
+  authors:
+  - Van Hedger, S.C.
+  - Halpern, A.R.
+  - Vollweiler, D.J.
+  - Smith, E.E.
+  - Pfordresher, P.Q.
+  students:
+  - Smith, E.E.
+  title: Is Hey Jude in the right key? Cognitive components of absolute pitch memory
+  journal: Memory & Cognition
+  volume: '52'
+  pages: 1142-1151
+  doi: 10.3758/s13421-024-01530-x
+  pdf: 2024_MC.pdf
+  lab_site: true
+
+- id: 2024-pi
+  type: article
+  year: 2024
+  authors:
+  - Mathiesen, S.L.
+  - Van Hedger, S.C.
+  - Irsik, V.C.
+  - Bain, M.M.
+  - Johnsrude, I.S.
+  - Herrmann, B.
+  title: Exploring age differences in absorption and enjoyment during story listening
+  journal: Psychology International
+  volume: '6'
+  pages: 667-684
+  doi: 10.3390/psycholint6020041
+  pdf: 2024_PI.pdf
+  lab_site: true
+
+- id: 2024-cog
+  type: article
+  year: 2024
+  authors:
+  - Sweet, S.
+  - Van Hedger, S.C.
+  - Batterink, L.J.
+  title: 'Of words and whistles: Statistical learning operates similarly for identical sounds perceived as speech
+    and non-speech'
+  journal: Cognition
+  volume: '242'
+  article: '105649'
+  doi: 10.1016/j.cognition.2023.105649
+  pdf: 2024_COG.pdf
+  lab_site: true
+
+- id: 2024-cups-hull
+  type: article
+  year: 2024
+  authors:
+  - Hull, K.
+  - Van Hedger, K.
+  - Van Hedger, S.C.
+  students:
+  - Hull, K.
+  title: Absorption relates to individual differences in visual face pareidolia
+  journal: Current Psychology
+  volume: '43'
+  pages: 4458-4474
+  doi: 10.1007/s12144-023-04670-6
+  pdf: 2023_CUPS.pdf
+  lab_site: true
+
+- id: 2023-paca
+  type: article
+  year: 2023
+  authors:
+  - Van Hedger, S.C.
+  - Bongiovanni, N.
+  - Khudhair, H.
+  students:
+  - Bongiovanni, N.
+  - Khudhair, H.
+  title: 'Some like it sharp: Song familiarity influences musical preference for absolute tuning'
+  journal: Psychology of Aesthetics, Creativity, and the Arts
+  status: Advance online publication
+  doi: 10.1037/aca0000636
+  pdf: 2023_PACA.pdf
+  lab_site: true
+
+- id: 2023-ms
+  type: article
+  year: 2023
+  authors:
+  - Van Hedger, S.C.
+  - Bongiovanni, N.
+  students:
+  - Bongiovanni, N.
+  title: 'Widespread but limited in context: Absolute tuning judgments are disrupted by relative pitch cues'
+  journal: Music & Science
+  volume: '6'
+  doi: 10.1177/20592043231208626
+  pdf: 2023_MS.pdf
+  lab_site: true
+
+- id: 2023-jevp
+  type: article
+  year: 2023
+  authors:
+  - Schertz, K.E.
+  - Kotabe, H.P.
+  - Meidenbauer, K.L.
+  - Layden, E.A.
+  - Zhen, J.
+  - Bowman, J.E.
+  - Lakhtakia, T.
+  - Lyu, M.
+  - Paraschos, O.A.
+  - Janey, E.A.
+  - Samtani, A.L.
+  - Stier, A.J.
+  - Gehrke, K.
+  - Van Hedger, S.C.
+  - Vohs, K.D.
+  - Berman, M.G.
+  title: Nature's path to thinking about others and the surrounding environment
+  journal: Journal of Environmental Psychology
+  volume: '89'
+  article: '102046'
+  doi: 10.1016/j.jenvp.2023.102046
+  pdf: 2023_JEVP.pdf
+  lab_site: true
+
+- id: 2023-mc
+  type: article
+  year: 2023
+  authors:
+  - Van Hedger, S.C.
+  - Bongiovanni, N.
+  - Heald, S.L.M.
+  - Nusbaum, H.C.
+  students:
+  - Bongiovanni, N.
+  title: Absolute pitch judgments of familiar melodies generalize across timbre and octave
+  journal: Memory & Cognition
+  volume: '51'
+  pages: 1898-1910
+  doi: 10.3758/s13421-023-01429-z
+  pdf: 2023_MC.pdf
+  lab_site: true
+
+- id: 2023-app
+  type: article
+  year: 2023
+  authors:
+  - Bongiovanni, N.
+  - Heald, S.L.M.
+  - Nusbaum, H.C.
+  - Van Hedger, S.C.
+  students:
+  - Bongiovanni, N.
+  title: Generalizing across tonal context, timbre, and octave in rapid absolute pitch training
+  journal: Attention, Perception, & Psychophysics
+  volume: '85'
+  pages: 525-542
+  doi: 10.3758/s13414-023-02653-0
+  pdf: 2023_APP.pdf
+  lab_site: true
+
+- id: 2023-pbr
+  type: article
+  year: 2023
+  authors:
+  - Alexander, E.
+  - Van Hedger, S.C.
+  - Batterink, L.J.
+  title: 'Learning words without trying: Daily second language podcasts support word-form learning in adults'
+  journal: Psychonomic Bulletin & Review
+  volume: '30'
+  pages: 751-762
+  doi: 10.3758/s13423-022-02190-1
+  pdf: 2023_PBR.pdf
+  lab_site: true
+
+- id: 2022-jevp-schertz
+  type: article
+  year: 2022
+  authors:
+  - Schertz, K.E.
+  - Bowman, J.E.
+  - Kotabe, H.P.
+  - Layden, E.A.
+  - Zhen, J.
+  - Lakhtakia, T.
+  - Lyu, M.
+  - Paraschos, O.A.
+  - Van Hedger, S.C.
+  - Rim, N.K.
+  - Vohs, K.D.
+  - Berman, M.G.
+  title: 'Environmental influences on affect and cognition: A study of natural and commercial semi-public spaces'
+  journal: Journal of Environmental Psychology
+  volume: '83'
+  article: '101852'
+  doi: 10.1016/j.jenvp.2022.101852
+  pdf: 2022_JEVPB.pdf
+  lab_site: true
+
+- id: 2022-jevp-brancato
+  type: article
+  year: 2022
+  authors:
+  - Brancato, G.
+  - Van Hedger, K.
+  - Berman, M.G.
+  - Van Hedger, S.C.
+  students:
+  - Brancato, G.
+  title: Simulated nature walks improve psychological well-being along a natural to urban continuum
+  journal: Journal of Environmental Psychology
+  volume: '81'
+  article: '101779'
+  doi: 10.1016/j.jenvp.2022.101779
+  pdf: 2022_JEVPA.pdf
+  lab_site: true
+
+- id: 2022-ab
+  type: article
+  year: 2022
+  authors:
+  - Dumas, T.M.
+  - Ellis, W.E.
+  - Van Hedger, S.C.
+  - Litt, D.M.
+  - MacDonald, M.
+  title: Lockdown, bottoms up? Changes in adolescent substance use across the COVID-19 pandemic
+  journal: Addictive Behaviors
+  volume: '131'
+  article: '107326'
+  doi: 10.1016/j.addbeh.2022.107326
+  pdf: 2022_AB.pdf
+  lab_site: true
+
+- id: 2022-cog
+  type: article
+  year: 2022
+  authors:
+  - Van Hedger, S.C.
+  - Johnsrude, I.S.
+  - Batterink, L.J.
+  title: Musical instrument familiarity affects statistical learning of tone sequences
+  journal: Cognition
+  volume: '218'
+  article: '104949'
+  doi: 10.1016/j.cognition.2021.104949
+  pdf: 2022_COG.pdf
+  lab_site: true
+
+- id: 2022-jocn
+  type: article
+  year: 2022
+  authors:
+  - Heald, S.L.M.
+  - Van Hedger, S.C.
+  - Veillette, J.
+  - Reis, K.
+  - Snyder, J.S.
+  - Nusbaum, H.C.
+  title: 'Going beyond rote auditory learning: Neural patterns of generalized auditory learning'
+  journal: Journal of Cognitive Neuroscience
+  volume: '34'
+  pages: 425-444
+  doi: 10.1162/jocn_a_01805
+  pdf: 2022_JOCN.pdf
+  lab_site: true
+
+- id: 2022-shar
+  type: chapter
+  year: 2022
+  authors:
+  - Van Hedger, S.C.
+  - Johnsrude, I.S.
+  title: Speech perception under adverse listening conditions
+  source: In A. Popper, A. Coffin (Eds.), Springer Handbook of Auditory Research. Springer, Cham.
+  doi: 10.1007/978-3-030-81542-4_6
+  pdf: 2022_SHAR.pdf
+  lab_site: false
+
+- id: 2021-sr
+  type: article
+  year: 2021
+  authors:
+  - Reis, K.S.
+  - Heald, S.L.M.
+  - Veillette, J.P.
+  - Van Hedger, S.C.
+  - Nusbaum, H.C.
+  title: Individual differences in human frequency-following response predict pitch labeling ability
+  journal: Scientific Reports
+  volume: '11'
+  article: '14290'
+  doi: 10.1038/s41598-021-93312-7
+  pdf: 2021_SR.pdf
+  lab_site: true
+
+- id: 2020-plos
+  type: article
+  year: 2020
+  authors:
+  - Van Hedger, S.C.
+  - Veillette, J.P.
+  - Heald, S.L.M.
+  - Nusbaum, H.C.
+  title: 'Revisiting continuous versus discrete models of human behavior: The case of absolute pitch'
+  journal: PLOS ONE
+  volume: '15'
+  issue: '12'
+  article: e0244308
+  doi: 10.1371/journal.pone.0244308
+  pdf: 2020_PLOS.pdf
+  lab_site: true
+
+- id: 2020-bl
+  type: article
+  year: 2020
+  authors:
+  - Uddin, S.
+  - Reis, K.
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  - Nusbaum, H.C.
+  title: Cortical mechanisms of talker normalization in fluent sentences
+  journal: Brain & Language
+  volume: '201'
+  article: '104722'
+  doi: 10.1016/j.bandl.2019.104722
+  pdf: 2020_BL.pdf
+  lab_site: true
+
+- id: 2019-plos
+  type: article
+  year: 2019
+  authors:
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  - Nusbaum, H.C.
+  title: Absolute pitch can be learned by some adults
+  journal: PLOS ONE
+  volume: '14'
+  issue: '9'
+  article: e0223047
+  doi: 10.1371/journal.pone.0223047
+  pdf: 2019_PLOS.pdf
+  lab_site: false
+
+- id: 2019-cs
+  type: article
+  year: 2019
+  authors:
+  - Van Hedger, S.C.
+  - Nusbaum, H.C.
+  - Heald, S.L.M.
+  - Huang, A.
+  - Kotabe, H.
+  - Berman, M.G.
+  title: The aesthetic preference for nature sounds depends on sound object recognition
+  journal: Cognitive Science
+  volume: '43'
+  article: e12734
+  doi: 10.1111/cogs.12734
+  pdf: 2019_CS.pdf
+  lab_site: false
+
+- id: 2019-fip
+  type: article
+  year: 2019
+  authors:
+  - Stenfors, C.
+  - Van Hedger, S.C.
+  - …
+  - Berman, M.G.
+  title: 'Positive effects of nature on cognitive performance across multiple experiments: Test order but not affect
+    modulates the cognitive effects'
+  journal: Frontiers in Psychology
+  volume: '10'
+  article: '1413'
+  doi: 10.3389/fpsyg.2019.01413
+  pdf: 2019_FiP.pdf
+  lab_site: false
+
+- id: 2019-pbr
+  type: article
+  year: 2019
+  authors:
+  - Van Hedger, S.C.
+  - Nusbaum, H.C.
+  - Clohisy, L.
+  - Jaeggi, S.M.
+  - Buschkuehl, M.
+  - Berman, M.G.
+  title: 'Of cricket chirps and car horns: The effect of nature sounds on cognitive performance'
+  journal: Psychonomic Bulletin & Review
+  volume: '26'
+  pages: 522-530
+  doi: 10.3758/s13423-018-1539-1
+  pdf: 2018_PBR.pdf
+  lab_site: false
+
+- id: 2019-cog
+  type: article
+  year: 2019
+  authors:
+  - Zhen, A.
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  - Goldin-Meadow, S.
+  - Tian, X.
+  title: Manual directional gestures facilitate cross-modal perceptual learning
+  journal: Cognition
+  volume: '187'
+  pages: 179-187
+  doi: 10.1016/j.cognition.2019.03.004
+  pdf: 2019_COG.pdf
+  lab_site: false
+
+- id: 2018-ap
+  type: article
+  year: 2018
+  authors:
+  - Van Hedger, S.C.
+  - Nusbaum, H.C.
+  title: 'Individual differences in absolute pitch performance: Contributions of working memory, musical expertise,
+    and tonal language background'
+  journal: Acta Psychologica
+  volume: '191'
+  pages: 251-260
+  doi: 10.1016/j.actpsy.2018.10.007
+  pdf: 2018_AP.pdf
+  lab_site: false
+
+- id: 2018-xhp
+  type: article
+  year: 2018
+  authors:
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  - Uddin, S.
+  - Nusbaum, H.C.
+  title: 'A note by any other name: Intonation context rapidly changes absolute note judgments'
+  journal: 'Journal of Experimental Psychology: Human Perception & Performance'
+  volume: '44'
+  pages: 1268-1282
+  doi: 10.1037/xhp0000536
+  pdf: 2018_XHP.pdf
+  lab_site: false
+
+- id: 2018-eacb
+  type: entry
+  year: 2018
+  authors:
+  - Van Hedger, S.C.
+  - Nusbaum, H.C.
+  title: Absolute pitch
+  source: In J. Vonk, T. K. Shackelford (Eds.), Encyclopedia of Animal Cognition and Behavior. Springer, Cham.
+  pdf: 2018_EACB.pdf
+  lab_site: false
+
+- id: 2018-cobs
+  type: article
+  year: 2018
+  authors:
+  - Nusbaum, H.C.
+  - Uddin, S.
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  title: Consolidating skill learning through sleep
+  journal: Current Opinion in Behavioral Sciences
+  volume: '20'
+  pages: 174-182
+  doi: 10.1016/j.cobeha.2018.01.013
+  pdf: 2018_COBS.pdf
+  lab_site: false
+
+- id: 2018-bl
+  type: article
+  year: 2018
+  authors:
+  - Uddin, S.
+  - Heald, S.L.M.
+  - Van Hedger, S.C.
+  - Nusbaum, H.C.
+  title: 'Hearing sounds as words: Neural responses to environmental sounds in the context of fluent speech'
+  journal: Brain & Language
+  volume: '179'
+  pages: 51-61
+  doi: 10.1016/j.bandl.2018.02.004
+  pdf: 2018_BL.pdf
+  lab_site: false
+
+- id: 2018-cog
+  type: article
+  year: 2018
+  authors:
+  - Uddin, S.
+  - Heald, S.L.M.
+  - Van Hedger, S.C.
+  - Klos, S.
+  - Nusbaum, H.C.
+  title: Understanding environmental sounds in sentence context
+  journal: Cognition
+  volume: '172'
+  pages: 134-143
+  doi: 10.1016/j.cognition.2017.12.009
+  pdf: 2018_COG.pdf
+  lab_site: false
+
+- id: 2018-qjep
+  type: article
+  year: 2018
+  authors:
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  - Nusbaum, H.C.
+  title: Long-term pitch memory for music recordings is related to auditory working memory precision
+  journal: The Quarterly Journal of Experimental Psychology
+  volume: '71'
+  pages: 879-891
+  doi: 10.1080/17470218.2017.1307427
+  pdf: 2017_QJEP.pdf
+  lab_site: false
+
+- id: 2017-pbr
+  type: article
+  year: 2017
+  authors:
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  - Huang, A.
+  - Rutstein, B.
+  - Nusbaum, H.C.
+  title: 'Telling in-tune from out-of-tune: Widespread evidence for implicit absolute intonation'
+  journal: Psychonomic Bulletin & Review
+  volume: '24'
+  pages: 481-488
+  doi: 10.3758/s13423-016-1099-1
+  pdf: 2017_PBR.pdf
+  lab_site: false
+
+- id: 2017-plm
+  type: chapter
+  year: 2017
+  authors:
+  - Heald, S.L.M.
+  - Van Hedger, S.C.
+  - Nusbaum, H.C.
+  title: 'Understanding sound: Auditory skill acquisition'
+  source: Psychology of Learning and Motivation, 67, 53-93.
+  doi: 10.1016/bs.plm.2017.03.003
+  pdf: 2017_PLM.pdf
+  lab_site: false
+
+- id: 2017-fip
+  type: article
+  year: 2017
+  authors:
+  - Heald, S.L.M.
+  - Van Hedger, S.C.
+  - Nusbaum, H.C.
+  co_first:
+  - Heald, S.L.M.
+  - Van Hedger, S.C.
+  title: Perceptual plasticity for auditory object recognition
+  journal: Frontiers in Psychology
+  volume: '8'
+  article: '781'
+  doi: 10.3389/fpsyg.2017.00781
+  pdf: 2017_FiP.pdf
+  lab_site: false
+
+- id: 2016-cog
+  type: article
+  year: 2016
+  authors:
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  - Nusbaum, H.C.
+  title: What the [bleep]? Enhanced absolute pitch memory for a 1000 Hz sine tone
+  journal: Cognition
+  volume: '154'
+  pages: 139-150
+  doi: 10.1016/j.cognition.2016.06.001
+  pdf: 2016_COG.pdf
+  lab_site: false
+
+- id: 2015-jasa
+  type: article
+  year: 2015
+  authors:
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  - Nusbaum, H.C.
+  title: 'The effects of acoustic variability on absolute pitch categorization: Evidence for contextual tuning'
+  journal: Journal of the Acoustical Society of America
+  volume: '138'
+  issue: '1'
+  pages: 436-446
+  doi: 10.1121/1.4922952
+  pdf: 2015_JASA.pdf
+  lab_site: false
+
+- id: 2015-cog
+  type: article
+  year: 2015
+  authors:
+  - Van Hedger, S.C.
+  - Heald, S.L.M.
+  - Koch, R.
+  - Nusbaum, H.C.
+  title: Auditory working memory predicts individual differences in absolute pitch learning
+  journal: Cognition
+  volume: '140'
+  pages: 95-110
+  doi: 10.1016/j.cognition.2015.03.012
+  pdf: 2015_COG.pdf
+  lab_site: false
+
+- id: 2015-mp
+  type: article
+  year: 2015
+  authors:
+  - Van Hedger, S.C.
+  - Palmer, C.
+  - Hogstrom, A.
+  - Nusbaum, H.C.
+  title: Sleep consolidation of musical competence
+  journal: Music Perception
+  volume: '33'
+  issue: '2'
+  pages: 163-178
+  doi: 10.1525/mp.2015.33.2.163
+  pdf: 2015_MP.pdf
+  lab_site: false
+
+- id: 2014-fin
+  type: article
+  year: 2014
+  authors:
+  - Heald, S.L.M.
+  - Van Hedger, S.C.
+  - Nusbaum, H.C.
+  title: Auditory category knowledge in experts and novices
+  journal: Frontiers in Neuroscience
+  volume: '8'
+  article: '260'
+  doi: 10.3389/fnins.2014.00260
+  pdf: 2014_FiN.pdf
+  lab_site: false
+
+- id: 2013-app
+  type: article
+  year: 2013
+  authors:
+  - Hedger, S.C.
+  - Nusbaum, H.C.
+  - Lescop, O.
+  - Wallisch, P.
+  - Hoeckner, B.
+  title: Music can elicit a visual motion aftereffect
+  journal: Attention, Perception, & Psychophysics
+  volume: '75'
+  issue: '5'
+  pages: 1039-1047
+  doi: 10.3758/s13414-013-0443-z
+  pdf: 2013_APP.pdf
+  lab_site: false
+
+- id: 2013-ps
+  type: article
+  year: 2013
+  authors:
+  - Hedger, S.C.
+  - Heald, S.L.M.
+  - Nusbaum, H.C.
+  title: Absolute pitch may not be so absolute
+  journal: Psychological Science
+  volume: '24'
+  issue: '8'
+  pages: 1496-1502
+  doi: 10.1177/0956797612473310
+  pdf: 2013_PS.pdf
+  lab_site: false
+
+- id: 2013-plos
+  type: article
+  year: 2013
+  authors:
+  - Hedger, S.C.
+  - Nusbaum, H.C.
+  - Hoeckner, B.
+  title: Conveying movement in music and prosody
+  journal: PLOS ONE
+  volume: '8'
+  issue: '10'
+  article: e76744
+  doi: 10.1371/journal.pone.0076744
+  pdf: 2013_PLOS.pdf
+  lab_site: false

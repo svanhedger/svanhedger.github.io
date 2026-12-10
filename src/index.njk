@@ -1,0 +1,47 @@
+---
+layout: base.njk
+---
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="kicker">Associate Professor · Huron University</span>
+   <h1>Stephen C. Van Hedger</h1>
+   <p class="lead">I study how people learn and remember the patterns in sound, using music and speech as windows into auditory plasticity across the lifespan.</p>
+   <div class="chips">
+    <a href="/cv/SVH_CV.pdf">CV</a>
+    <a href="https://scholar.google.com/citations?user=n2T5t1cAAAAJ">Google Scholar</a>
+    <a href="https://osf.io/h3x8g/">OSF</a>
+    <a href="https://www.researchgate.net/profile/Stephen_Van_Hedger">ResearchGate</a>
+    <a href="mailto:{{ site.email }}">Email</a>
+   </div>
+  </div>
+  <figure class="hero-photo"><img src="/img/huron.jpg" alt="Stone archways at Huron University in autumn"></figure>
+ </div>
+</section>
+
+<section class="block">
+ <div class="wrap split">
+  <figure class="portrait-circle"><img src="/img/portrait.png" alt="One-line drawing portrait of Stephen Van Hedger, by Shannon Heald"></figure>
+  <div>
+   <h2>About</h2>
+   <p>I am an Associate Professor in the Department of Psychology at Huron University, where I direct the <a href="/hap-lab/">Huron Auditory Perception (HAP) Lab</a>. My research uses behavioural and neuroscientific methods (fMRI, EEG, eye tracking) to ask how prior experience shapes perception, how plastic auditory perception remains in adulthood, and how implicit and explicit learning build auditory representations.</p>
+   <p>Much of my research runs online with <a href="https://www.jspsych.org">jsPsych</a>, and my <a href="/resources/">experiment scripts</a> are free to use in your own research. If you have questions about any of them, feel free to <a href="mailto:{{ site.email }}">get in touch</a>.</p>
+  </div>
+ </div>
+</section>
+
+<section class="block tint">
+ <div class="wrap">
+  <span class="kicker">Publications</span>
+  <h2>Recent work</h2>
+{%- for g in publications | recentArticles(3) | byYear %}
+  <h3 class="pub-year">{{ g.year }}</h3>
+  <ul class="pubs">
+{%- for p in g.items %}
+   <li>{{ p | ref(false) | safe }}</li>
+{%- endfor %}
+  </ul>
+{%- endfor %}
+  <p class="more"><a href="/publications/">All publications →</a></p>
+ </div>
+</section>
