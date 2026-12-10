@@ -1,0 +1,33 @@
+---
+layout: base.njk
+title: Publications
+kicker: Publications
+heading: Publications
+lead: "Grouped by type and year. A + marks co-first authors. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=n2T5t1cAAAAJ)."
+---
+{% include "page-head.njk" %}
+{%- set sections = [
+  {heading: "Peer-reviewed articles", types: ["article"]},
+  {heading: "Book chapters and encyclopedia entries", types: ["chapter", "entry"]},
+  {heading: "Preprints", types: ["preprint"]}
+] %}
+<section class="block">
+ <div class="wrap">
+  <nav class="chips" aria-label="Sections" style="margin:0 0 2rem">
+{%- for s in sections %}<a href="#{{ s.heading | slugify }}">{{ s.heading }}</a>{% endfor %}
+  </nav>
+{%- for s in sections %}
+{%- set items = publications | whereIn("type", s.types) %}
+  <h2 class="pub-section" id="{{ s.heading | slugify }}">{{ s.heading }}</h2>
+{%- for g in items | byYear %}
+  <h3 class="pub-year">{{ g.year }}</h3>
+  <ul class="pubs">
+{%- for p in g.items %}
+   <li>{{ p | ref(false) | safe }}</li>
+{%- endfor %}
+  </ul>
+{%- endfor %}
+{%- endfor %}
+  <p class="note">Electronic versions of papers are provided as a professional courtesy to ensure timely dissemination of academic work for individual, noncommercial purposes. Copyright and all rights therein reside with the respective copyright holders, as stated within each paper. These files may not be reposted without permission.</p>
+ </div>
+</section>

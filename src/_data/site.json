@@ -1,0 +1,12 @@
+{
+  "name": "Stephen C. Van Hedger",
+  "url": "https://svanhedger.github.io",
+  "description": "Stephen C. Van Hedger, Associate Professor of Psychology at Huron University, studies how people learn and remember patterns in sound.",
+  "email": "svanhedg@uwo.ca",
+  "nav": [
+    {"text": "Home", "url": "/"},
+    {"text": "Publications", "url": "/publications/"},
+    {"text": "Teaching & Resources", "url": "/resources/"},
+    {"text": "HAP Lab", "url": "/hap-lab/"}
+  ]
+}

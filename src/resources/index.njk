@@ -1,0 +1,34 @@
+---
+layout: base.njk
+title: Teaching & Resources
+kicker: Teaching & Resources
+heading: Teaching and research resources
+lead: Course pages, experiment scripts, and tutorials that are free to use in your own teaching and research.
+items:
+  - title: jsPsych experiment scripts
+    text: jsPsych scripts for web-based behavioural testing, including working memory tasks (n-back, digit span, reading span), attention tasks (ANT, Simon), questionnaires, and pitch tasks. Free to adapt for your own research.
+    url: /jspsych/
+    button: Browse the scripts
+  - title: Psychology 2830A
+    text: Course page for Psychology 2830A, Research in Psychology, at Huron University, with practice materials and R tutorials on relevant course concepts.
+    url: /2830A/
+    button: Open the course page
+  - title: jsPsych video tutorials
+    text: A four-part video series from the HAP Lab on programming an online experiment in jsPsych, from setup to a full lexical decision task.
+    url: https://haplab.ca/tutorials/
+    button: Watch the tutorials
+---
+{% include "page-head.njk" %}
+<section class="block">
+ <div class="wrap">
+  <div class="res-list">
+{%- for r in items %}
+   <article class="card">
+    <h2>{{ r.title }}</h2>
+    <p>{{ r.text }}</p>
+    <a class="btn" href="{{ r.url }}">{{ r.button }}</a>
+   </article>
+{%- endfor %}
+  </div>
+ </div>
+</section>
