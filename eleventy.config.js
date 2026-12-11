@@ -1,7 +1,7 @@
 import { load as yamlLoad } from "js-yaml";
 import markdownIt from "markdown-it";
 
-const md = markdownIt({ html: false, linkify: false, typographer: true });
+const md = markdownIt({ html: true, linkify: false, typographer: true });
 const PDF_BASE = "/pubs/";
 const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
 
